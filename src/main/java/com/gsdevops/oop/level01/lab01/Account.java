@@ -20,11 +20,27 @@ public class Account {
     }
 
     public String getAccountInformation(){
-        return """                
+        return """
                 Account Name: %s
                 Account Number: %s
                 Current Balance: $%.2f
                 """.formatted(this.accountHolderName, this.accountNumber, this.currentBalance);
+    }
+
+    @Override
+    public boolean equals(Object obj){
+      if(!(obj instanceof Account)){
+            return false;
+      }
+      //if obj is null, the above comparison convers it
+
+      else if (this == obj){
+            return true;
+        }
+
+      Account other = (Account) obj;
+      return this.accountNumber == other.accountNumber;
+
     }
 
 }

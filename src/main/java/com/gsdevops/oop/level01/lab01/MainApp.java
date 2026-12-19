@@ -12,5 +12,8 @@ public class MainApp {
         acc2.withdrawMoney(1000.00);
         String acc2Info = acc2.getAccountInformation();
         System.out.println(acc2Info);
+
+        AccountExperiments.referenceReassignment();
     }
+
 }
